@@ -1422,7 +1422,7 @@ EVMT,Invesco Electric Vehicle Metals Commodity Strategy No K-1 ETF,ETF,NASDAQ
 EVO,Evotec SE - American Depositary Shares each representing 1/2 of one ordinary share,Stock,NASDAQ
 EVOX,Evolution Global Acquisition Corp - Class A Ordinary Shares,Stock,NASDAQ
 EVRG,"Evergy, Inc. - Common Stock",Stock,NASDAQ
-EVRL,Everli Global Holdings - Class A Ordinary Shares,Stock,NASDAQ
+EVRL,Everli Global Holdings - Class A Common Stock,Stock,NASDAQ
 EVSD,Eaton Vance Short Duration Income ETF,ETF,NASDAQ
 EVYM,Eaton Vance High Income Municipal ETF,ETF,NASDAQ
 EWAV,East West Ave Acquisition Corp. - Common Stock,Stock,NASDAQ
@@ -1924,7 +1924,6 @@ HERO,Global X Video Games & Esports ETF,ETF,NASDAQ
 HERZ,"Herzfeld Credit Income Fund, Inc.  - Closed End Fund",Stock,NASDAQ
 HFBL,"Home Federal Bancorp, Inc. of Louisiana - Common Stock",Stock,NASDAQ
 HFFG,HF Foods Group Inc. - Common Stock,Stock,NASDAQ
-HFSP,TradersAI Large Cap Equity & Cash ETF,ETF,NASDAQ
 HFWA,Heritage Financial Corporation - Common Stock,Stock,NASDAQ
 HGBL,Heritage Global Inc. - Common Stock,Stock,NASDAQ
 HHS,"Harte Hanks, Inc. - Common Stock",Stock,NASDAQ
@@ -3075,7 +3074,7 @@ OPAL,OPAL Fuels Inc. - Class A Common Stock,Stock,NASDAQ
 OPBK,OP Bancorp - Common Stock,Stock,NASDAQ
 OPCH,"Option Care Health, Inc. - Common Stock",Stock,NASDAQ
 OPEN,Opendoor Technologies Inc  - Common Stock,Stock,NASDAQ
-OPHI,CollPlant Biotechnologies Ltd. - Ordinary Shares,Stock,NASDAQ
+OPHI,OptiPhi Computing Ltd. - Ordinary Shares,Stock,NASDAQ
 OPI,Office Properties Income Trust - Common shares of beneficial interest,Stock,NASDAQ
 OPK,"Opko Health, Inc. - Common Stock",Stock,NASDAQ
 OPNW,"OpenWorld, Inc. - Common Stock",Stock,NASDAQ
@@ -3162,7 +3161,6 @@ PBCS,Portfolio Building Block World Consumer Staples ETF,ETF,NASDAQ
 PBEU,Portfolio Building Block European Banks Index ETF,ETF,NASDAQ
 PBFS,"Pioneer Bancorp, Inc. - Common Stock",Stock,NASDAQ
 PBHC,"Pathfinder Bancorp, Inc. - Common Stock",Stock,NASDAQ
-PBK,PowerBank Corporation - Common Stock,Stock,NASDAQ
 PBLS,"Parabilis Medicines, Inc. - Common Stock",Stock,NASDAQ
 PBM,Psyence Biomedical Ltd. - Common Shares,Stock,NASDAQ
 PBOG,Portfolio Building Block Integrated Oil and Gas and Exploration and Production Index ETF,ETF,NASDAQ
@@ -3299,6 +3297,7 @@ POM,POMDOCTOR LIMITED - Class A Ordinary Shares,Stock,NASDAQ
 PONO,"Pono Capital Four, Inc. - Class A Ordinary Shares",Stock,NASDAQ
 PONY,Pony AI Inc. - American Depositary Shares,Stock,NASDAQ
 POOL,Pool Corporation - Common Stock,Stock,NASDAQ
+POWB,PowerBank Corporation - Common Stock,Stock,NASDAQ
 POWI,"Power Integrations, Inc. - Common Stock",Stock,NASDAQ
 POWL,"Powell Industries, Inc. - Common Stock",Stock,NASDAQ
 POWW,Outdoor Holding Company - Common Stock,Stock,NASDAQ
@@ -6997,7 +6996,7 @@ FLO,"Flowers Foods, Inc. Common Stock",Stock,NYSE
 FLOC,Flowco Holdings Inc. Class A Common Stock,Stock,NYSE
 FLOT,iShares Floating Rate Bond ETF,ETF,Cboe BZX
 FLOW,Global X U.S. Cash Flow Kings 100 ETF,ETF,NYSE Arca
-FLQL,Franklin U.S. Large Cap Multifactor Index ETF,ETF,Cboe BZX
+FLQL,Franklin Core U.S. Enhanced Equity ETF,ETF,Cboe BZX
 FLQM,Franklin U.S. Mid Cap Multifactor Index ETF,ETF,Cboe BZX
 FLQS,Franklin U.S. Small Cap Multifactor Index ETF,ETF,Cboe BZX
 FLR,Fluor Corporation Common Stock,Stock,NYSE
@@ -7687,7 +7686,6 @@ HYTI,FT Vest High Yield & Target Income ETF,ETF,NYSE Arca
 HYTR,Counterpoint High Yield Trend ETF,ETF,NYSE
 HYUP,Xtrackers High Beta High Yield Bond ETF,ETF,NYSE Arca
 HZN,Bright Horizon Energy Corporation Common Stock,Stock,NYSE
-HZO,"MarineMax, Inc.  (FL) Common Stock",Stock,NYSE
 IACL,GraniteShares US 100 Autocallable Income ETF,ETF,Cboe BZX
 IAF,"abrdn Australia Equity Fund, Inc. Common Stock",Stock,NYSE American
 IAG,Iamgold Corporation Ordinary Shares,Stock,NYSE
@@ -11087,7 +11085,6 @@ VABS,Virtus Newfleet ABS/MBS ETF,ETF,NYSE Arca
 VAC,Marriott Vacations Worldwide Corporation Common Stock,Stock,NYSE
 VAIC,VegaShares US Equity Autocallable Conservative Income ETF,ETF,NYSE Arca
 VAIE,VegaShares US Equity Autocallable Income ETF,ETF,NYSE Arca
-VAL,Valaris Limited Common Shares,Stock,NYSE
 VALE,VALE S.A.  American Depositary Shares Each Representing one common share,Stock,NYSE
 VALQ,American Century U.S. Quality Value ETF,ETF,NYSE Arca
 VAMO,Cambria Value and Momentum ETF,ETF,Cboe BZX
