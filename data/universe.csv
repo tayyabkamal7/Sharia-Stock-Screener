@@ -122,6 +122,7 @@ AGCC,Agencia Comercial Spirits Ltd - Class A Ordinary Share,Stock,NASDAQ
 AGEM,abrdn Emerging Markets Dividend Active ETF,ETF,NASDAQ
 AGEN,Agenus Inc. - Common Stock,Stock,NASDAQ
 AGGA,EA Astoria Beacon Dynamic Core US Fixed Income ETF,ETF,NASDAQ
+AGII,REX AI Growth & Income ETF,ETF,NASDAQ
 AGIO,"Agios Pharmaceuticals, Inc. - Common Stock",Stock,NASDAQ
 AGIX,KraneShares Public-Private AI & Technology ETF,ETF,NASDAQ
 AGLT,"Agility Robotics, Inc. - Ordinary Shares",Stock,NASDAQ
@@ -133,6 +134,7 @@ AGNG,Global X Aging Population ETF,ETF,NASDAQ
 AGNT,"AGNT, Inc. - Common Stock",Stock,NASDAQ
 AGPU,Axe Compute Inc. - Common Stock,Stock,NASDAQ
 AGRZ,Agroz Inc. - Class A Ordinary Shares,Stock,NASDAQ
+AGXI,"Ace Green Holdings, Inc. - Common stock",Stock,NASDAQ
 AGYS,"Agilysys, Inc. - Common Stock",Stock,NASDAQ
 AGZD,WisdomTree Interest Rate Hedged U.S. Aggregate Bond Fund,ETF,NASDAQ
 AHCO,AdaptHealth Corp.  - Common Stock,Stock,NASDAQ
@@ -869,6 +871,7 @@ CGC,Canopy Growth Corporation - Common Shares,Stock,NASDAQ
 CGCF,Cartesian Growth Corporation IV - Class A Ordinary Shares,Stock,NASDAQ
 CGEM,"Cullinan Therapeutics, Inc. - Common Stock",Stock,NASDAQ
 CGEN,Compugen Ltd. - Ordinary Shares,Stock,NASDAQ
+CGII,REX Crypto Growth & Income ETF,ETF,NASDAQ
 CGNT,Cognyte Software Ltd. - Ordinary Shares,Stock,NASDAQ
 CGNX,Cognex Corporation - Common Stock,Stock,NASDAQ
 CGO,Calamos Global Total Return Fund - Closed End Fund,Stock,NASDAQ
@@ -1043,7 +1046,6 @@ CRMD,CorMedix Inc. - Common Stock,Stock,NASDAQ
 CRMG,Leverage Shares 2X Long CRM Daily ETF,ETF,NASDAQ
 CRML,Critical Metals Corp. - Ordinary Shares,Stock,NASDAQ
 CRMN,Skyline Builders Group Holding Limited - Class A Ordinary Shares,Stock,NASDAQ
-CRMT,"America's Car-Mart, Inc. - Common Stock",Stock,NASDAQ
 CRNC,Cerence Inc. - Common Stock,Stock,NASDAQ
 CRNT,Ceragon Networks Ltd. - Ordinary Shares,Stock,NASDAQ
 CROB,Defiance China Robotics ETF,ETF,NASDAQ
@@ -1233,7 +1235,6 @@ DRVN,Driven Brands Holdings Inc. - Common Stock,Stock,NASDAQ
 DSAC,Daedalus Special Acquisition Corp. - Class A Ordinary Shares,Stock,NASDAQ
 DSC,DSC Holdings Ltd. - American Depositary Shares,Stock,NASDAQ
 DSGN,"Design Therapeutics, Inc. - Common Stock",Stock,NASDAQ
-DSGR,"Distribution Solutions Group, Inc. - Common Stock",Stock,NASDAQ
 DSGX,The Descartes Systems Group Inc. - Common Stock,Stock,NASDAQ
 DSP,Viant Technology Inc. - common stock,Stock,NASDAQ
 DSWL,"Deswell Industries, Inc. - Common Shares",Stock,NASDAQ
@@ -1544,6 +1545,7 @@ FIEE,"FiEE, Inc - Common Stock",Stock,NASDAQ
 FIGG,Leverage Shares 2x Long FIG Daily ETF,ETF,NASDAQ
 FIGR,"Figure Technology Solutions, Inc. - Class A Common Stock",Stock,NASDAQ
 FIGX,FIGX Capital Acquisition Corp. - Class A ordinary share,Stock,NASDAQ
+FII,REX FANG & Innovation Growth & Income ETF,ETF,NASDAQ
 FIMU,Fidelity Intermediate Municipal Income ETF,ETF,NASDAQ
 FINW,FinWise Bancorp - Common Stock,Stock,NASDAQ
 FINX,Global X FinTech ETF,ETF,NASDAQ
@@ -2850,6 +2852,7 @@ NCT,Intercont (Cayman) Limited - Class A Ordinary shares,Stock,NASDAQ
 NCTY,The9 Limited - American Depository Shares,Stock,NASDAQ
 NDAA,Ned Davis Research 360 Dynamic Allocation ETF,ETF,NASDAQ
 NDAQ,"Nasdaq, Inc. - Common Stock",Stock,NASDAQ
+NDII,REX Nasdaq-100 Growth & Income ETF,ETF,NASDAQ
 NDLS,Noodles & Company - Class A Common Stock,Stock,NASDAQ
 NDRA,ENDRA Life Sciences Inc. - Common Stock,Stock,NASDAQ
 NDSN,Nordson Corporation - Common Stock,Stock,NASDAQ
@@ -2896,6 +2899,7 @@ NKLR,Terra Innovatum Global N.V. - Ordinary shares,Stock,NASDAQ
 NKSH,"National Bankshares, Inc. - Common Stock",Stock,NASDAQ
 NKTR,Nektar Therapeutics - Common Stock,Stock,NASDAQ
 NKTX,"Nkarta, Inc. - Common Stock",Stock,NASDAQ
+NLST,"Netlist, Inc. - Common Stock",Stock,NASDAQ
 NMAD,"Nomad Power Solutions, Inc. - Common Stock",Stock,NASDAQ
 NMFC,New Mountain Finance Corporation - Common Stock,Stock,NASDAQ
 NMIH,NMI Holdings Inc - Common Stock,Stock,NASDAQ
@@ -3358,7 +3362,6 @@ PSIG,PS International Group Ltd. - Ordinary Shares,Stock,NASDAQ
 PSIX,"Power Solutions International, Inc. - Common Stock",Stock,NASDAQ
 PSL,Invesco Dorsey Wright Consumer Staples Momentum ETF,ETF,NASDAQ
 PSMT,"PriceSmart, Inc. - Common Stock",Stock,NASDAQ
-PSNL,"Personalis, Inc. - Common Stock",Stock,NASDAQ
 PSNY,Polestar Automotive Holding UK Limited - Class A ADS,Stock,NASDAQ
 PSNYW,Polestar Automotive Holding UK Limited - Class C-1 ADS (ADW),Stock,NASDAQ
 PSQL,Pasqal Holding SA - Ordinary Shares,Stock,NASDAQ
@@ -3496,6 +3499,7 @@ QYLG,Global X Nasdaq 100 Covered Call & Growth ETF,ETF,NASDAQ
 RAA,SMI 3Fourteen REAL Asset Allocation ETF,ETF,NASDAQ
 RACC,Research Alliance Corporation III - Class A Ordinary Shares,Stock,NASDAQ
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,Stock,NASDAQ
+RACV,Research Alliance Corporation V - Ordinary Shares,Stock,NASDAQ
 RADD,AB US Research Advanced ETF,ETF,NASDAQ
 RADX,Radiopharm Theranostics Limited - American Depositary Shares,Stock,NASDAQ
 RAIL,"Freightcar America, Inc. - Common Stock",Stock,NASDAQ
@@ -4831,7 +4835,6 @@ AEO,"American Eagle Outfitters, Inc. Common Stock",Stock,NYSE
 AEON,"AEON Biopharma, Inc. Class A Common Stock",Stock,NYSE American
 AER,AerCap Holdings N.V. Ordinary Shares,Stock,NYSE
 AERO,"Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)",Stock,NYSE
-AES,The AES Corporation Common Stock,Stock,NYSE
 AESB,Harbor AlphaEdge Small Cap Core ETF,ETF,NYSE Arca
 AESG,Harbor AlphaEdge Small Cap Growth ETF,ETF,NYSE Arca
 AESI,Atlas Energy Solutions Inc. Common Stock,Stock,NYSE
@@ -5965,6 +5968,7 @@ CPNJ,Calamos Nasdaq - 100 Structured Alt Protection ETF -June,ETF,NYSE Arca
 CPNM,Calamos Nasdaq-100 Structured Alt Protection ETF - March,ETF,NYSE Arca
 CPNQ,Calamos Nasdaq-100 Structured Alt Protection ETF December,ETF,NYSE Arca
 CPNS,Calamos Nasdaq-100 Structured Alt Protection ETF  September,ETF,NYSE Arca
+CPQL,Counterpoint Quantitative Large Equity ETF,ETF,NYSE Arca
 CPRA,Calamos Russell 2000 Structured Alt Protection ETF - April,ETF,NYSE Arca
 CPRI,Capri Holdings Limited Ordinary Shares,Stock,NYSE
 CPRJ,Calamos Russell 2000 Structured Alt Protection ETF  July,ETF,NYSE Arca
@@ -6290,6 +6294,7 @@ DIG,ProShares Ultra Energy,ETF,NYSE Arca
 DIHP,Dimensional International High Profitability ETF,ETF,Cboe BZX
 DIM,WisdomTree International MidCap Dividend Fund,ETF,NYSE Arca
 DIN,"Dine Brands Global, Inc. Common Stock",Stock,NYSE
+DINK,Roundhill S&P 500 Defensive Income ETF,ETF,Cboe BZX
 DINO,HF Sinclair Corporation Common Stock,Stock,NYSE
 DINT,Davis Select International ETF,ETF,Cboe BZX
 DIPR,Corgi Space & Satellite Communications ETF,ETF,Cboe BZX
@@ -6376,6 +6381,7 @@ DRAM,Roundhill Memory ETF,ETF,Cboe BZX
 DRAY,YieldMax DKNG Option Income Strategy ETF,ETF,NYSE Arca
 DRD,DRDGOLD Limited American Depositary Shares,Stock,NYSE
 DRES,GMO Domestic Resilience ETF,ETF,NYSE Arca
+DRFT,The Sector Rotation Long/Short ETF,ETF,NYSE Arca
 DRGN,Themes China Generative Artificial Intelligence ETF,ETF,Cboe BZX
 DRI,"Darden Restaurants, Inc. Common Stock",Stock,NYSE
 DRIP,Direxion Daily S&P Oil & Gas Exp. & Prod. Bear 2X ETF,ETF,NYSE Arca
@@ -7421,10 +7427,12 @@ GSBD,"Goldman Sachs BDC, Inc. Common Stock",Stock,NYSE
 GSC,Goldman Sachs Small Cap Equity ETF,ETF,NYSE Arca
 GSCZ,Goldman Sachs Securitized Income ETF,ETF,NYSE Arca
 GSEE,Goldman Sachs MarketBeta Emerging Markets Equity ETF,ETF,Cboe BZX
+GSEF,GuideStone Funds Equity Index ETF,ETF,NYSE Arca
 GSEP,FT Vest U.S. Equity Moderate Buffer ETF - September,ETF,Cboe BZX
 GSEU,Goldman Sachs ActiveBeta Europe Equity ETF,ETF,NYSE Arca
 GSEW,Goldman Sachs Equal Weight U.S. Large Cap Equity ETF,ETF,Cboe BZX
 GSG,iShares GSCI Commodity-Indexed Trust Fund,ETF,NYSE Arca
+GSGF,GuideStone Funds Growth Equity Index ETF,ETF,NYSE Arca
 GSID,Goldman Sachs MarketBeta International Equity ETF,ETF,Cboe BZX
 GSIE,Goldman Sachs ActiveBeta International Equity ETF,ETF,NYSE Arca
 GSJY,Goldman Sachs ActiveBeta Japan Equity ETF,ETF,NYSE Arca
@@ -7438,7 +7446,9 @@ GSSC,GS ActiveBeta U.S. Small Cap Equity ETF,ETF,NYSE Arca
 GSST,Goldman Sachs Ultra Short Bond ETF,ETF,Cboe BZX
 GSUI,Grayscale Sui Staking ETF,ETF,NYSE Arca
 GSUS,Goldman Sachs MarketBeta U.S. Equity ETF,ETF,Cboe BZX
+GSVF,GuideStone Funds Value Equity Index ETF,ETF,NYSE Arca
 GSWO,Goldman Sachs ActiveBeta World Equity ETF,ETF,Cboe BZX
+GSXF,GuideStone Funds International Equity Index ETF,ETF,NYSE Arca
 GSY,Invesco Ultra Short Duration ETF,ETF,NYSE Arca
 GTE,Gran Tierra Energy Inc. Common Stock,Stock,NYSE American
 GTEK,Goldman Sachs Future Tech Leaders Equity ETF,ETF,NYSE Arca
@@ -7733,7 +7743,6 @@ IBIM,iShares iBonds Oct 2036 Term TIPS ETF,ETF,NYSE Arca
 IBLC,iShares Blockchain and Tech ETF,ETF,NYSE Arca
 IBLY,FT Vest Equity Target Income Plus 0-3 Month Treasury ETF,ETF,Cboe BZX
 IBM,International Business Machines Corporation Common Stock,Stock,NYSE
-IBMO,iShares iBonds Dec 2026 Term Muni Bond ETF,ETF,Cboe BZX
 IBMP,iShares iBonds Dec 2027 Term Muni Bond ETF,ETF,Cboe BZX
 IBMQ,iShares iBonds Dec 2028 Term Muni Bond ETF,ETF,Cboe BZX
 IBMR,iShares iBonds Dec 2029 Term Muni Bond ETF,ETF,Cboe BZX
@@ -8167,7 +8176,7 @@ JPIE,JPMorgan Income ETF,ETF,NYSE Arca
 JPIN,JPMorgan Diversified Return International Equity ETF,ETF,NYSE Arca
 JPLD,JPMorgan Limited Duration Bond ETF,ETF,NYSE Arca
 JPM,JP Morgan Chase & Co. Common Stock,Stock,NYSE
-JPMB,JPMorgan USD Emerging Markets Sovereign Bond ETF,ETF,NYSE Arca
+JPMB,JPMorgan Active USD Emerging Markets Bond ETF,ETF,NYSE Arca
 JPME,JPMorgan Diversified Return U.S. Mid Cap Equity ETF,ETF,NYSE Arca
 JPND,MicroSectors -3x Short Japan ETNs,ETF,Cboe BZX
 JPNU,MicroSectors 3x Long Japan ETNs,ETF,Cboe BZX
@@ -8978,7 +8987,6 @@ NFLW,Roundhill NFLX WeeklyPay ETF,ETF,Cboe BZX
 NFLY,YieldMax NFLX Option Income Strategy ETF,ETF,NYSE Arca
 NFRA,Northern Trust STOXX Global Broad Infrastructure ETF,ETF,NYSE Arca
 NFX,Corgi NFLX 2x Daily ETF,ETF,Cboe BZX
-NG,Novagold Resources Inc.,Stock,NYSE American
 NGG,"National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",Stock,NYSE
 NGIF,Nuveen Global Infrastructure Fund: ETF Class Shares,ETF,NYSE Arca
 NGS,"Natural Gas Services Group, Inc. Common Stock",Stock,NYSE
@@ -9364,7 +9372,6 @@ PBOT,Pictet AI & Automation ETF,ETF,NYSE Arca
 PBP,Invesco S&P 500 BuyWrite ETF,ETF,Cboe BZX
 PBR,Petroleo Brasileiro S.A. Petrobras ADS,Stock,NYSE
 PBSE,PGIM S&P 500 Buffer 20 ETF - September,ETF,Cboe BZX
-PBT,Permian Basin Royalty Trust Common Stock,Stock,NYSE
 PBTP,Invesco 0-5 Yr US TIPS ETF,ETF,Cboe BZX
 PBUS,Invesco MSCI USA ETF,ETF,Cboe BZX
 PBW,Invesco WilderHill Clean Energy ETF,ETF,NYSE Arca
@@ -10475,7 +10482,6 @@ SSMR,Sunshine Silver Mining & Refining Company Common Stock,Stock,NYSE
 SSO,ProShares Ultra S&P500,ETF,NYSE Arca
 SSPC,Leverage Shares 2X Short SPCX Daily ETF,ETF,Cboe BZX
 SSPY,Stratified LargeCap Index ETF,ETF,NYSE Arca
-SST,"System1, Inc. Class A Common Stock",Stock,NYSE
 SSTK,"Shutterstock, Inc. Common Stock",Stock,NYSE
 SSUS,Day Hagan Smart Sector ETF,ETF,NYSE Arca
 SSXU,Day Hagan Smart Sector International ETF,ETF,NYSE Arca
