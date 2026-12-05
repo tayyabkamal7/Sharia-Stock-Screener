@@ -3082,7 +3082,7 @@ OPI,Office Properties Income Trust - Common shares of beneficial interest,Stock,
 OPK,"Opko Health, Inc. - Common Stock",Stock,NASDAQ
 OPNW,"OpenWorld, Inc. - Common Stock",Stock,NASDAQ
 OPPJ,WisdomTree Japan Opportunities Fund,ETF,NASDAQ
-OPRA,Opera Limited - American Depositary Shares,Stock,NASDAQ
+OPRA,Opera Limited - Ordinary Shares,Stock,NASDAQ
 OPRT,Oportun Financial Corporation - common stock,Stock,NASDAQ
 OPRX,OptimizeRx Corporation - Common Stock,Stock,NASDAQ
 OPTH,Optimi Health Corp. - Common Shares,Stock,NASDAQ
@@ -4881,7 +4881,6 @@ AHBM,Amplify Top 10 Asia Memory ETF,ETF,NYSE Arca
 AHLT,AHL Trend ETF,ETF,NYSE Arca
 AHR,"American Healthcare REIT, Inc. Common Stock",Stock,NYSE
 AHRT,"AH Realty Trust, Inc. Common Stock",Stock,NYSE
-AHT,Ashford Hospitality Trust Inc Common Stock,Stock,NYSE
 AHYB,American Century Select High Yield ETF,ETF,NYSE Arca
 AI,"C3.ai, Inc. Class A Common Stock",Stock,NYSE
 AIB,AIB Data Centers Inc. Common Stock,Stock,NYSE American
@@ -8115,7 +8114,7 @@ JETU,MAX Airlines 3X Leveraged ETNs,ETF,NYSE Arca
 JFLI,JPMorgan Flexible Income ETF,ETF,NYSE Arca
 JFLX,JPMorgan Flexible Debt ETF,ETF,NYSE Arca
 JFR,Nuveen Floating Rate Income Fund Common Stock,Stock,NYSE
-JGH,Nuveen Global High Income Fund Common Shares of Beneficial Interest,Stock,NYSE
+JGH,Nuveen Global Credit Income Fund Common Shares of Beneficial Interest,Stock,NYSE
 JGRO,JPMorgan Active Growth ETF,ETF,NYSE Arca
 JGRW,Jensen Quality Growth ETF,ETF,NYSE Arca
 JHAC,John Hancock Fundamental All Cap Core ETF,ETF,NYSE Arca
@@ -8915,7 +8914,6 @@ MYE,"Myers Industries, Inc. Common Stock",Stock,NYSE
 MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock",Stock,NYSE
 MYLD,Cambria Micro and SmallCap Shareholder Yield ETF,ETF,Cboe BZX
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",Stock,NYSE
-MYND,"Mynd.ai, Inc. American Depositary Shares",Stock,NYSE American
 MYO,Myomo Inc. Common Stock,Stock,NYSE American
 MYY,ProShares Short MidCap400,ETF,NYSE Arca
 MZYX,MOZAYYX Acquisition Corp. Class A Ordinary Shares,Stock,NYSE
@@ -8923,7 +8921,7 @@ MZZ,ProShares UltraShort MidCap400,ETF,NYSE Arca
 NABL,"N-able, Inc. Common Stock",Stock,NYSE
 NAC,Nuveen California Quality Municipal Income Fund,Stock,NYSE
 NACP,Impact Shares NAACP Minority Empowerment ETF,ETF,NYSE Arca
-NAD,Nuveen Quality Municipal Income Fund Common Stock,Stock,NYSE
+NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,Stock,NYSE
 NAIL,Direxion Daily Homebuilders & Supplies Bull 3X ETF,ETF,NYSE Arca
 NAK,"Northern Dynasty Minerals, Ltd. Common Stock",Stock,NYSE American
 NAN,Nuveen New York Quality Municipal Income Fund Common Stock,Stock,NYSE
@@ -8969,7 +8967,7 @@ NDIV,Amplify Energy & Natural Resources Covered Call ETF,ETF,NYSE Arca
 NDMO,Nuveen Dynamic Municipal Opportunities Fund Common Shares of Beneficial Interest,Stock,NYSE
 NDOW,Anydrus Advantage ETF,ETF,Cboe BZX
 NE,Noble Corporation plc A Ordinary Shares,Stock,NYSE
-NEA,Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01,Stock,NYSE
+NEA,Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest,Stock,NYSE
 NEAR,iShares Short Duration Bond Active ETF,ETF,Cboe BZX
 NEBX,Tradr 2X Long NBIS Daily ETF,ETF,Cboe BZX
 NECK,xETFs AI Bottlenecks ETF,ETF,NYSE Arca
@@ -9038,7 +9036,7 @@ NMB,Simplify National Muni Bond ETF,ETF,NYSE Arca
 NMBL,NovaTide Flexible Allocation ETF,ETF,NYSE Arca
 NMCO,Nuveen Municipal Credit Opportunities Fund Common Shares,Stock,NYSE
 NMG,Nouveau Monde Graphite Inc. Common Shares,Stock,NYSE
-NMI,"Nuveen Municipal Income Fund, Inc. Common Stock",Stock,NYSE
+NMI,"Nuveen Municipal High Income Fund, Inc. Common Stock",Stock,NYSE
 NML,Neuberger Energy Infrastructure and Income Fund Inc. Common Stock,Stock,NYSE American
 NMR,Nomura Holdings Inc ADR American Depositary Shares,Stock,NYSE
 NMS,Nuveen Minnesota Quality Municipal Income Fund ,Stock,NYSE
@@ -9068,7 +9066,7 @@ NOW,"ServiceNow, Inc. Common Stock",Stock,NYSE
 NOWX,Corgi NOW 2x Daily ETF,ETF,Cboe BZX
 NP,Neptune Insurance Holdings Inc. Class A Common Stock,Stock,NYSE
 NPB,"Northpointe Bancshares, Inc. Common Stock",Stock,NYSE
-NPCT,Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest,Stock,NYSE
+NPCT,Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest,Stock,NYSE
 NPFE,NPF Core Equity ETF,ETF,Cboe BZX
 NPK,"National Presto Industries, Inc. Common Stock",Stock,NYSE
 NPKI,NPK International Inc. Common Stock,Stock,NYSE
