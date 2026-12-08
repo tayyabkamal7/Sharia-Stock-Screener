@@ -112,7 +112,6 @@ AEYE,"AudioEye, Inc. - Common Stock",Stock,NASDAQ
 AFCG,Advanced Flower Capital Inc. - Common Stock,Stock,NASDAQ
 AFDM,First Trust Active Factor International ETF,ETF,NASDAQ
 AFEM,First Trust Active Factor Emerging Markets ETF,ETF,NASDAQ
-AFJK,"Aimei Health Technology Co., Ltd - Ordinary Share",Stock,NASDAQ
 AFOS,ARS Focused Opportunity Strategy ETF,ETF,NASDAQ
 AFRI,Forafric Global PLC - Ordinary Shares,Stock,NASDAQ
 AFRM,"Affirm Holdings, Inc. - Class A Common Stock",Stock,NASDAQ
@@ -528,7 +527,6 @@ BENF,Beneficient - Class A Common Stock,Stock,NASDAQ
 BESO,GSR Crypto Core3 ETF,ETF,NASDAQ
 BETR,Better Home & Finance Holding Company - Class A Common Stock,Stock,NASDAQ
 BFC,Bank First Corporation - Common Stock,Stock,NASDAQ
-BFLR,"BlueFlare, Inc. - Common Stock",Stock,NASDAQ
 BFLX,iShares Flexible Equity Active ETF,ETF,NASDAQ
 BFRG,"Bullfrog AI Holdings, Inc. - Common Stock",Stock,NASDAQ
 BFRI,Biofrontera Inc. - Common Stock,Stock,NASDAQ
@@ -1661,7 +1659,6 @@ FTGS,First Trust Growth Strength ETF,ETF,NASDAQ
 FTH,"Faeth Therapeutics, Inc.  - Common Stock",Stock,NASDAQ
 FTHA,Forefront Tech Holdings Acquisition Corp - Class A Ordinary Shares,Stock,NASDAQ
 FTHI,First Trust BuyWrite Income ETF,ETF,NASDAQ
-FTHM,Fathom Holdings Inc. - Common Stock,Stock,NASDAQ
 FTLF,"FitLife Brands, Inc. - Common Stock",Stock,NASDAQ
 FTNT,"Fortinet, Inc. - Common Stock",Stock,NASDAQ
 FTQI,First Trust Nasdaq BuyWrite Income ETF,ETF,NASDAQ
@@ -2264,7 +2261,6 @@ JANX,"Janux Therapeutics, Inc. - Common Stock",Stock,NASDAQ
 JAPN,Horizon Kinetics Japan Owner Operator ETF,ETF,NASDAQ
 JATT,JATT II Acquisition Corp - Ordinary Shares,Stock,NASDAQ
 JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,Stock,NASDAQ
-JBDI,JBDI Holdings Limited - Class A Ordinary Shares,Stock,NASDAQ
 JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",Stock,NASDAQ
 JBIO,"Jade Biosciences, Inc. - Common Stock",Stock,NASDAQ
 JBLU,JetBlue Airways Corporation - Common Stock,Stock,NASDAQ
@@ -2376,7 +2372,7 @@ KRNY,Kearny Financial - Common Stock,Stock,NASDAQ
 KROP,Global X AgTech & Food Innovation ETF,ETF,NASDAQ
 KROS,"Keros Therapeutics, Inc. - common stock",Stock,NASDAQ
 KRRO,"Korro Bio, Inc. - Common Stock",Stock,NASDAQ
-KRSA,"Korsana Biosciences, Inc. - Common Stock",Stock,NASDAQ
+KRSA,"Korsana Biosciences, Inc. - Ordinary Shares",Stock,NASDAQ
 KRT,Karat Packaging Inc. - Common Stock,Stock,NASDAQ
 KRUS,"Kura Sushi USA, Inc. - Class A Common Stock",Stock,NASDAQ
 KRYS,"Krystal Biotech, Inc. - Common Stock",Stock,NASDAQ
@@ -3056,8 +3052,8 @@ OMCL,"Omnicell, Inc. - Common Stock",Stock,NASDAQ
 OMDA,"Omada Health, Inc. - Common Stock",Stock,NASDAQ
 OMER,Omeros Corporation - Common Stock,Stock,NASDAQ
 OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",Stock,NASDAQ
-OMH,Ohmyhome Limited - Class A Ordinary Shares,Stock,NASDAQ
 OMSE,OMS Energy Technologies Inc. - Ordinary Shares,Stock,NASDAQ
+OMSW,Ohmyswift Limited - Class A Ordinary Shares,Stock,NASDAQ
 ON,ON Semiconductor Corporation - Common Stock,Stock,NASDAQ
 ONB,Old National Bancorp - Common Stock,Stock,NASDAQ
 ONC,BeOne Medicines Ltd. - American Depositary Shares,Stock,NASDAQ
@@ -4089,7 +4085,6 @@ TFGZ,Thornburg Focus Growth Fund,ETF,NASDAQ
 TFNS,T. Rowe Price Financials ETF,ETF,NASDAQ
 TFSL,TFS Financial Corporation - Common Stock,Stock,NASDAQ
 TGHL,The GrowHub Limited - Class A Ordinary Shares,Stock,NASDAQ
-TGL,Treasure Global Inc. - Common Stock,Stock,NASDAQ
 TGRZ,China AI Tigers LLM ETF,ETF,NASDAQ
 TGTX,"TG Therapeutics, Inc. - Common Stock",Stock,NASDAQ
 TH,Target Hospitality Corp. - Common Stock,Stock,NASDAQ
@@ -4213,6 +4208,7 @@ TSDD,GraniteShares 2x Short TSLA Daily ETF,ETF,NASDAQ
 TSEE,T. Rowe Price Small Cap ETF,ETF,NASDAQ
 TSEL,Touchstone Sands Capital US Select Growth ETF,ETF,NASDAQ
 TSEM,Tower Semiconductor Ltd. - Ordinary Shares,Stock,NASDAQ
+TSGB,Treasure Global Inc. - Common Stock,Stock,NASDAQ
 TSHA,"Taysha Gene Therapies, Inc. - Common Stock",Stock,NASDAQ
 TSIE,Thrivent Securitized Income ETF,ETF,NASDAQ
 TSL,GraniteShares 1.25x Long TSLA Daily ETF,ETF,NASDAQ
@@ -4725,6 +4721,7 @@ ZURA,Zura Bio Limited - Class A Ordinary shares,Stock,NASDAQ
 ZVRA,"Zevra Therapeutics, Inc.  - Common Stock",Stock,NASDAQ
 ZYBT,Zhengye Biotechnology Holding Limited - Class A Ordinary Shares,Stock,NASDAQ
 ZYME,Zymeworks Inc. - Common Stock,Stock,NASDAQ
+ZYMX,JBDI Holdings Limited - Class A Ordinary Shares,Stock,NASDAQ
 ZYN,PTL LTD - Class A Ordinary Shares,Stock,NASDAQ
 A,"Agilent Technologies, Inc. Common Stock",Stock,NYSE
 AA,Alcoa Corporation Common Stock ,Stock,NYSE
@@ -7553,6 +7550,7 @@ HESM,Hess Midstream LP Class A Representing Limited Partner Interests,Stock,NYSE
 HEWJ,iShares Currency Hedged MSCI Japan ETF,ETF,NYSE Arca
 HEZU,iShares Currency Hedged MSCI Eurozone ETF,ETF,NYSE Arca
 HF,DGA Core Plus Absolute Return ETF,ETF,NYSE
+HFA,NAA Allocation ETF,ETF,Cboe BZX
 HFEQ,Unlimited HFEQ Equity Long/Short ETF,ETF,NYSE
 HFGM,Unlimited HFGM Global Macro ETF,ETF,NYSE
 HFGO,Hartford Large Cap Growth ETF,ETF,Cboe BZX
@@ -8914,6 +8912,7 @@ MYE,"Myers Industries, Inc. Common Stock",Stock,NYSE
 MYI,"Blackrock MuniYield Quality Fund III, Inc Common Stock",Stock,NYSE
 MYLD,Cambria Micro and SmallCap Shareholder Yield ETF,ETF,Cboe BZX
 MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",Stock,NYSE
+MYND,"Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",Stock,NYSE American
 MYO,Myomo Inc. Common Stock,Stock,NYSE American
 MYY,ProShares Short MidCap400,ETF,NYSE Arca
 MZYX,MOZAYYX Acquisition Corp. Class A Ordinary Shares,Stock,NYSE
@@ -10074,6 +10073,7 @@ SCD,LMP Capital and Income Fund Inc. Common Stock,Stock,NYSE
 SCDV,Bahl & Gaynor Small Cap Dividend ETF,ETF,NYSE Arca
 SCEC,Sterling Capital Enhanced Core Bond ETF,ETF,Cboe BZX
 SCEP,Sterling Capital Hedged Equity Premium Income ETF,ETF,Cboe BZX
+SCFL,Sterling Capital Large Cap Value Focused Factor ETF,ETF,Cboe BZX
 SCHA,Schwab U.S. Small-Cap ETF,ETF,NYSE Arca
 SCHB,Schwab U.S. Broad Market ETF,ETF,NYSE Arca
 SCHC,Schwab International Small-Cap Equity ETF,ETF,NYSE Arca
@@ -10107,13 +10107,16 @@ SCM,Stellus Capital Investment Corporation Common Stock,Stock,NYSE
 SCMB,Schwab Municipal Bond ETF,ETF,NYSE Arca
 SCMC,Sterling Capital Multi-Strategy Income ETF,ETF,Cboe BZX
 SCMY,Corgi U.S. Small-Cap 15% Structured Buffer ETF - May Series,ETF,Cboe BZX
+SCNC,Sterling Capital North Carolina Intermediate Tax-Free ETF,ETF,Cboe BZX
 SCNM,Sterling Capital National Municipal Bond ETF,ETF,Cboe BZX
 SCO,ProShares UltraShort Bloomberg Crude Oil,ETF,NYSE Arca
 SCOW,Pacer S&P SmallCap 600 Quality FCF Aristocrats ETF,ETF,Cboe BZX
 SCSB,Sterling Capital Short Duration Bond ETF,ETF,Cboe BZX
 SCSE,Corgi U.S. Small-Cap 15% Structured Buffer ETF - September Series,ETF,Cboe BZX
+SCSV,Sterling Capital Small Cap Value ETF,ETF,Cboe BZX
 SCUB,Sterling Capital Ultra Short Bond ETF,ETF,Cboe BZX
 SCUS,Schwab Ultra-Short Income ETF,ETF,NYSE Arca
+SCVA,Sterling Capital Virginia Intermediate Tax-Free ETF,ETF,Cboe BZX
 SCYB,Schwab High Yield Bond ETF,ETF,NYSE Arca
 SD,"SandRidge Energy, Inc. Common Stock",Stock,NYSE
 SDCI,USCF SummerHaven Dynamic Commodity Strategy No K-1 Fund,ETF,NYSE Arca
@@ -10297,6 +10300,7 @@ SMCP,SMART Mid Cap ETF,ETF,NYSE Arca
 SMCY,YieldMax SMCI Option Income Strategy ETF,ETF,NYSE Arca
 SMDC,Nomura Small and Mid Cap ETF,ETF,NYSE Arca
 SMDD,UltraPro Short MidCap400,ETF,NYSE Arca
+SMDS,"DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",Stock,NYSE
 SMDV,ProShares Russell 2000 Dividend Growers ETF,ETF,Cboe BZX
 SMDX,Intech S&P Small-Mid Cap Diversified Alpha ETF,ETF,NYSE Arca
 SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),Stock,NYSE
