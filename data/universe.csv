@@ -362,7 +362,6 @@ ASML,ASML Holding N.V. - New York Registry Shares,Stock,NASDAQ
 ASMU,Direxion Daily ASML Bull 2X ETF,ETF,NASDAQ
 ASND,Ascendis Pharma A/S - Ordinary Share,Stock,NASDAQ
 ASO,"Academy Sports and Outdoors, Inc. - Common Stock",Stock,NASDAQ
-ASPC,A SPAC III Acquisition Corp. - Class A Ordinary Shares,Stock,NASDAQ
 ASPE,"Aspen Neuroscience, Inc. - Common Stock",Stock,NASDAQ
 ASPI,ASP Isotopes Inc. - Common Stock,Stock,NASDAQ
 ASPS,Altisource Portfolio Solutions S.A. - Common Stock,Stock,NASDAQ
@@ -586,7 +585,7 @@ BLKB,"Blackbaud, Inc. - Common Stock",Stock,NASDAQ
 BLLN,"BillionToOne, Inc. - Class A common stock",Stock,NASDAQ
 BLMN,"Bloomin' Brands, Inc. - Common Stock",Stock,NASDAQ
 BLNE,"Beeline Holdings, Inc. - Common Stock",Stock,NASDAQ
-BLNK,Blink Charging Co. - Common Stock,Stock,NASDAQ
+BLNK,Blink Energy Co. - Common Stock,Stock,NASDAQ
 BLRK,Bluerock Acquisition Corp. - Class A Ordinary Shares,Stock,NASDAQ
 BLRX,BioLineRx Ltd. - American Depositary Shares,Stock,NASDAQ
 BLSM,"BlossomHill Therapeutics, Inc. - Common Stock",Stock,NASDAQ
@@ -1442,10 +1441,12 @@ EXYN,"Exyn Technologies, Inc. - Common Stock",Stock,NASDAQ
 EYE,"National Vision Holdings, Inc. - Common Stock",Stock,NASDAQ
 EYEG,AB Corporate Bond ETF,ETF,NASDAQ
 EYPT,"EyePoint, Inc. - Common Stock",Stock,NASDAQ
+EZAI,AlphaDroid NextGen Defensive Momentum ETF,ETF,NASDAQ
 EZGO,EZGO Technologies Ltd. - Ordinary Shares,Stock,NASDAQ
 EZMO,AlphaDroid Broad Markets Momentum ETF,ETF,NASDAQ
 EZPW,"EZCORP, Inc. - Class A Non-Voting Common Stock",Stock,NASDAQ
 EZRO,AlphaDroid Defensive Sector Rotation ETF,ETF,NASDAQ
+EZSX,AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF,ETF,NASDAQ
 FA,First Advantage Corporation - Common Stock,Stock,NASDAQ
 FAAA,Fidelity AAA CLO ETF,ETF,NASDAQ
 FAAR,First Trust Alternative Absolute Return Strategy ETF,ETF,NASDAQ
@@ -2259,7 +2260,6 @@ JAGX,"Jaguar Health, Inc. - Common Stock",Stock,NASDAQ
 JAKK,"JAKKS Pacific, Inc. - Common Stock",Stock,NASDAQ
 JANX,"Janux Therapeutics, Inc. - Common Stock",Stock,NASDAQ
 JAPN,Horizon Kinetics Japan Owner Operator ETF,ETF,NASDAQ
-JATT,JATT II Acquisition Corp - Ordinary Shares,Stock,NASDAQ
 JAZZ,Jazz Pharmaceuticals plc - Ordinary Shares,Stock,NASDAQ
 JBHT,"J.B. Hunt Transport Services, Inc. - Common Stock",Stock,NASDAQ
 JBIO,"Jade Biosciences, Inc. - Common Stock",Stock,NASDAQ
@@ -2392,7 +2392,6 @@ KYMR,"Kymera Therapeutics, Inc. - Common Stock",Stock,NASDAQ
 KYNB,"Kyntra Bio, Inc. - Common Stock",Stock,NASDAQ
 KYTX,"Kyverna Therapeutics, Inc. - Common Stock",Stock,NASDAQ
 KZIA,Kazia Therapeutics Limited - American Depositary Shares,Stock,NASDAQ
-LAB,Standard BioTools Inc. - Common Stock,Stock,NASDAQ
 LABT,Lakewood-Amedex Biotherapeutics Inc. - Common Stock,Stock,NASDAQ
 LAES,SEALSQ Corp - Ordinary Shares,Stock,NASDAQ
 LAFA,LaFayette Acquisition Corp. - Ordinary Share,Stock,NASDAQ
@@ -3582,6 +3581,7 @@ RIME,"Algorhythm Holdings, Inc. - Common Stock",Stock,NASDAQ
 RING,iShares MSCI Global Gold Miners ETF,ETF,NASDAQ
 RINT,Russell Investments International Developed Equity ETF,ETF,NASDAQ
 RIOT,"Riot Platforms, Inc. - Common Stock",Stock,NASDAQ
+RITR,Reitar Logtech Holdings Limited - Class A Ordinary Shares,Stock,NASDAQ
 RIVN,"Rivian Automotive, Inc. - Class A Common Stock",Stock,NASDAQ
 RJET,Republic Airways Holdings Inc. - Common Stock,Stock,NASDAQ
 RKDA,"Arcadia Biosciences, Inc. - Common Stock",Stock,NASDAQ
@@ -4172,6 +4172,7 @@ TRGS,TRG Latin America Acquisitions Corp. - Class A Ordinary Shares,Stock,NASDAQ
 TRI,Thomson Reuters Corp - Common Shares,Stock,NASDAQ
 TRIB,Trinity Biotech plc - American Depositary Shares,Stock,NASDAQ
 TRIP,"TripAdvisor, Inc. - Common Stock",Stock,NASDAQ
+TRLN,"Treeline Biosciences, Inc.  - Common Stock",Stock,NASDAQ
 TRMB,Trimble Inc. - Common Stock,Stock,NASDAQ
 TRMD,TORM plc - Class A Common Stock,Stock,NASDAQ
 TRMK,Trustmark Corporation - Common Stock,Stock,NASDAQ
@@ -7289,6 +7290,7 @@ GHYG,iShares US & Intl High Yield Corp Bond ETF,ETF,Cboe BZX
 GIAX,Nicholas Global Equity and Income ETF,ETF,NYSE Arca
 GIB,CGI Inc. Common Stock,Stock,NYSE
 GIC,Global Industrial Company Common Stock,Stock,NYSE
+GICP,Guggenheim Core Plus Bond ETF,ETF,NYSE Arca
 GIGB,Goldman Sachs Access Investment Grade Corporate Bond ETF,ETF,NYSE Arca
 GIGL,Goldman Sachs Corporate Bond ETF,ETF,NYSE Arca
 GII,State Street SPDR S&P Global Infrastructure ETF,ETF,NYSE Arca
