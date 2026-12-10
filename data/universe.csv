@@ -288,6 +288,7 @@ ANTX,"AN2 Therapeutics, Inc. - Common Stock",Stock,NASDAQ
 ANTY,ProShares UltraShort Anthropic,ETF,NASDAQ
 ANV,GraniteShares Autocallable NVDA ETF,ETF,NASDAQ
 AOHY,Angel Oak High Yield Opportunities ETF,ETF,NASDAQ
+AOMC,American Ocean Minerals Corporation - Common Stock,Stock,NASDAQ
 AOSL,Alpha and Omega Semiconductor Limited - Common Shares,Stock,NASDAQ
 AOTG,AOT Growth and Innovation ETF,ETF,NASDAQ
 AOUT,"American Outdoor Brands, Inc. - Common Stock",Stock,NASDAQ
@@ -544,6 +545,7 @@ BGMS,"Bio Green Med Solution, Inc. - Common Stock",Stock,NASDAQ
 BGRN,iShares USD Green Bond ETF,ETF,NASDAQ
 BGRO,iShares Large Cap Growth Active ETF,ETF,NASDAQ
 BGUS,Baillie Gifford U.S. Equity Growth ETF,ETF,NASDAQ
+BHAI,BHAV Acquisition Corp II - Class A Ordinary Shares,Stock,NASDAQ
 BHAV,BHAV Acquisition Corp - Class A Ordinary Shares,Stock,NASDAQ
 BHDG,Nicholas Bitcoin Tail ETF,ETF,NASDAQ
 BHF,"Brighthouse Financial, Inc. - Common Stock",Stock,NASDAQ
@@ -754,6 +756,7 @@ CADL,"Candel Therapeutics, Inc. - Common Stock",Stock,NASDAQ
 CAE,CAE Inc - Common Shares,Stock,NASDAQ
 CAES,"Cantor Equity Partners VII, Inc. - Class A Ordinary Shares",Stock,NASDAQ
 CAFG,Pacer US Small Cap Cash Cows Growth Leaders ETF,ETF,NASDAQ
+CAGQ,Calamos Nasdaq Autocallable Growth ETF,ETF,NASDAQ
 CAI,"Caris Life Sciences, Inc. - Common Stock",Stock,NASDAQ
 CAII,Collective Acquisition Corp. II - Class A Ordinary Shares,Stock,NASDAQ
 CAIQ,Calamos Nasdaq Autocallable Income ETF,ETF,NASDAQ
@@ -811,6 +814,7 @@ CCG,Cheche Group Inc. - Class A Ordinary Shares,Stock,NASDAQ
 CCHP,Global X China Semiconductor ETF,ETF,NASDAQ
 CCII,Cohen Circle Acquisition Corp. II - Class A Ordinary Shares,Stock,NASDAQ
 CCLD,"CareCloud, Inc. - Common Stock",Stock,NASDAQ
+CCLO,Carbon Collective Long Horizon Core Equity ETF,ETF,NASDAQ
 CCML,Roundhill MLCC & Electronic Components ETF,ETF,NASDAQ
 CCNE,CNB Financial Corporation - Common Stock,Stock,NASDAQ
 CCNR,ALPS/CoreCommodity Natural Resources ETF,ETF,NASDAQ
@@ -2773,7 +2777,6 @@ MWH,"SOLV Energy, Inc. - Class A common stock",Stock,NASDAQ
 MWYN,"Marwynn Holdings, Inc. - Common stock",Stock,NASDAQ
 MXCT,"MaxCyte, Inc. - Common Stock",Stock,NASDAQ
 MXL,"MaxLinear, Inc - Common Stock",Stock,NASDAQ
-MYCF,State Street My2026 Corporate Bond ETF,ETF,NASDAQ
 MYCG,State Street My2027 Corporate Bond ETF,ETF,NASDAQ
 MYCH,State Street My2028 Corporate Bond ETF,ETF,NASDAQ
 MYCI,State Street My2029 Corporate Bond ETF,ETF,NASDAQ
@@ -2792,7 +2795,6 @@ MYHC,State Street My2029 High Yield Corporate Bond ETF,ETF,NASDAQ
 MYHD,State Street My2030 High Yield Corporate Bond ETF,ETF,NASDAQ
 MYHE,State Street My2031 High Yield Corporate Bond ETF,ETF,NASDAQ
 MYHF,State Street My2032 High Yield Corporate Bond ETF,ETF,NASDAQ
-MYMF,State Street My2026 Municipal Bond ETF,ETF,NASDAQ
 MYMG,State Street My2027 Municipal Bond ETF,ETF,NASDAQ
 MYMH,State Street My2028 Municipal Bond ETF,ETF,NASDAQ
 MYMI,State Street My2029 Municipal Bond ETF,ETF,NASDAQ
@@ -2806,6 +2808,7 @@ MYSZ,"My Size, Inc. - Common Stock",Stock,NASDAQ
 MYX,Maywood Acquisition Corp. 2 - Class A Ordinary Share,Stock,NASDAQ
 MZTI,The Marzetti Company - Common Stock,Stock,NASDAQ
 NAAS,NaaS Technology Inc. - American Depositary Shares,Stock,NASDAQ
+NACB,"National Capital Bancorp, Inc. - Common Stock",Stock,NASDAQ
 NAGE,"Niagen Bioscience, Inc. - Common Stock",Stock,NASDAQ
 NAII,"Natural Alternatives International, Inc. - Common Stock",Stock,NASDAQ
 NAKA,Nakamoto Inc. - Common Stock,Stock,NASDAQ
@@ -3050,7 +3053,6 @@ OMAB,Grupo Aeroportuario del Centro Norte S.A.B. de C.V. - American Depositary S
 OMCL,"Omnicell, Inc. - Common Stock",Stock,NASDAQ
 OMDA,"Omada Health, Inc. - Common Stock",Stock,NASDAQ
 OMER,Omeros Corporation - Common Stock,Stock,NASDAQ
-OMEX,"Odyssey Marine Exploration, Inc. - Common Stock",Stock,NASDAQ
 OMSE,OMS Energy Technologies Inc. - Ordinary Shares,Stock,NASDAQ
 OMSW,Ohmyswift Limited - Class A Ordinary Shares,Stock,NASDAQ
 ON,ON Semiconductor Corporation - Common Stock,Stock,NASDAQ
@@ -3628,7 +3630,6 @@ ROST,"Ross Stores, Inc. - Common Stock",Stock,NASDAQ
 RPAY,Repay Holdings Corporation - Class A Common Stock,Stock,NASDAQ
 RPD,"Rapid7, Inc. - Common Stock",Stock,NASDAQ
 RPGL,Republic Power Group Limited - Class A Ordinary Shares,Stock,NASDAQ
-RPID,"Rapid Micro Biosystems, Inc. - Class A Common Stock",Stock,NASDAQ
 RPRX,Royalty Pharma plc - Class A Ordinary Shares,Stock,NASDAQ
 RR,Richtech Robotics Inc. - Class B Common Stock,Stock,NASDAQ
 RRBI,"Red River Bancshares, Inc. - Common Stock",Stock,NASDAQ
@@ -4084,7 +4085,6 @@ TEXX,Horizon Kinetics Texas ETF,ETF,NASDAQ
 TFGZ,Thornburg Focus Growth Fund,ETF,NASDAQ
 TFNS,T. Rowe Price Financials ETF,ETF,NASDAQ
 TFSL,TFS Financial Corporation - Common Stock,Stock,NASDAQ
-TGHL,The GrowHub Limited - Class A Ordinary Shares,Stock,NASDAQ
 TGRZ,China AI Tigers LLM ETF,ETF,NASDAQ
 TGTX,"TG Therapeutics, Inc. - Common Stock",Stock,NASDAQ
 TH,Target Hospitality Corp. - Common Stock,Stock,NASDAQ
@@ -4125,6 +4125,7 @@ TLS,Telos Corporation - Common Stock,Stock,NASDAQ
 TLSA,Tiziana Life Sciences Ltd - Common Shares,Stock,NASDAQ
 TLSI,"TriSalus Life Sciences, Inc. - Common Stock",Stock,NASDAQ
 TLT,iShares 20+ Year Treasury Bond ETF,ETF,NASDAQ
+TLWR,Talawar Tx Inc. - Common stock,Stock,NASDAQ
 TLX,Telix Pharmaceuticals Limited - American Depositary Shares,Stock,NASDAQ
 TMB,Thornburg Multi Sector Bond ETF,ETF,NASDAQ
 TMC,TMC the metals company Inc. - Common Stock,Stock,NASDAQ
@@ -8129,6 +8130,7 @@ JHI,John Hancock Investors Trust Common Stock,Stock,NYSE
 JHID,John Hancock International High Dividend ETF,ETF,NYSE Arca
 JHLN,John Hancock Global Senior Loan ETF,ETF,NYSE Arca
 JHMB,John Hancock Mortgage-Backed Securities ETF,ETF,NYSE Arca
+JHMC,John Hancock Multi Asset Credit ETF,ETF,NYSE Arca
 JHMD,John Hancock Multifactor Developed International ETF,ETF,NYSE Arca
 JHML,John Hancock Multifactor Large Cap ETF,ETF,NYSE Arca
 JHMM,John Hancock Multifactor Mid Cap ETF,ETF,NYSE Arca
@@ -9686,6 +9688,7 @@ QBSF,AllianzIM U.S. Equity Buffer15 ETF,ETF,Cboe BZX
 QBSV,AllianzIM U.S Equity Buffer5 ETF,ETF,Cboe BZX
 QBTX,Tradr 2X Long QBTS Daily ETF,ETF,Cboe BZX
 QBUL,TrueShares Quarterly Bull Hedge ETF,ETF,Cboe BZX
+QC,Roundhill Quantum Computing ETF,ETF,Cboe BZX
 QCAP,FT Vest Nasdaq-100 Conservative Buffer ETF - April,ETF,Cboe BZX
 QCJA,FT Vest Nasdaq-100 Conservative Buffer ETF - January,ETF,Cboe BZX
 QCJL,FT Vest Nasdaq-100 Conservative Buffer ETF - July,ETF,Cboe BZX
@@ -10534,6 +10537,7 @@ STOX,Horizon Core Equity ETF,ETF,Cboe BZX
 STPZ,PIMCO 1-5 Year U.S. TIPS Index Exchange-Traded Fund,ETF,NYSE Arca
 STRN,SMART Trend 25 ETF,ETF,NYSE Arca
 STRW,"Strawberry Fields REIT, Inc. Common Stock",Stock,NYSE American
+STSY,iShares Systematic Treasury Active ETF,ETF,Cboe BZX
 STT,State Street Corporation Common Stock,Stock,NYSE
 STUB,"StubHub Holdings, Inc. Class A Common Stock",Stock,NYSE
 STVN,Stevanato Group S.p.A. Ordinary Shares,Stock,NYSE
@@ -11379,6 +11383,7 @@ WPAC,White Pearl Acquisition Corp. Class A Ordinary Shares,Stock,NYSE
 WPC,W. P. Carey Inc. REIT,Stock,NYSE
 WPM,Wheaton Precious Metals Corp Common Shares (Canada),Stock,NYSE
 WPP,WPP plc American Depositary Shares,Stock,NYSE
+WQLC,Wermers Quantitative U.S. Large Cap ETF,ETF,NYSE Arca
 WQTM,WisdomTree Quantum Computing Fund,ETF,Cboe BZX
 WR,Corgi U.S. War Machine ETF,ETF,Cboe BZX
 WRB,W.R. Berkley Corporation Common Stock,Stock,NYSE
