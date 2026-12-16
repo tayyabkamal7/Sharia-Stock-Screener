@@ -2064,7 +2064,6 @@ IBIT,iShares Bitcoin Trust ETF,ETF,NASDAQ
 IBKR,"Interactive Brokers Group, Inc. - Class A Common Stock",Stock,NASDAQ
 IBOT,VanEck Robotics ETF,ETF,NASDAQ
 IBRX,"ImmunityBio, Inc. - Common Stock",Stock,NASDAQ
-IBTG,iShares iBonds Dec 2026 Term Treasury ETF,ETF,NASDAQ
 IBTH,iShares iBonds Dec 2027 Term Treasury ETF,ETF,NASDAQ
 IBTI,iShares iBonds Dec 2028 Term Treasury ETF,ETF,NASDAQ
 IBTJ,iShares iBonds Dec 2029 Term Treasury ETF,ETF,NASDAQ
@@ -2372,7 +2371,6 @@ KOSS,Koss Corporation - Common Stock,Stock,NASDAQ
 KPLT,"Katapult Holdings, Inc. - Common Stock",Stock,NASDAQ
 KPRX,"Kiora Pharmaceuticals, Inc.  - Common Stock",Stock,NASDAQ
 KQQQ,Kurv Technology Titans Select ETF,ETF,NASDAQ
-KRAQ,KRAKacquisition Corp - Class A Ordinary Shares,Stock,NASDAQ
 KRKR,36Kr Holdings Inc. - American Depositary Shares,Stock,NASDAQ
 KRMD,"KORU Medical Systems, Inc. - Common Stock",Stock,NASDAQ
 KRNT,Kornit Digital Ltd. - Ordinary Shares,Stock,NASDAQ
@@ -2938,6 +2936,7 @@ NSSC,"NAPCO Security Technologies, Inc. - Common Stock",Stock,NASDAQ
 NSYS,Nortech Systems Incorporated - Common Stock,Stock,NASDAQ
 NTAL,GraniteShares 2x Long NTAP Daily ETF,ETF,NASDAQ
 NTAP,"NetApp, Inc. - Common Stock",Stock,NASDAQ
+NTAQ,KRAKacquisition Corp - Class A Ordinary Shares,Stock,NASDAQ
 NTCL,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,Stock,NASDAQ
 NTCR,Nuveen Technology & Infrastructure Credit ETF,ETF,NASDAQ
 NTCT,"NetScout Systems, Inc. - Common Stock",Stock,NASDAQ
@@ -6287,6 +6286,7 @@ DHSB,Day Hagan Smart Buffer ETF,ETF,NYSE Arca
 DHT,"DHT Holdings, Inc.",Stock,NYSE
 DHX,"DHI Group, Inc. Common Stock",Stock,NYSE
 DHY,UBS Asset Management High Yield Credit Fund Common Stock,Stock,NYSE American
+DI,Corgi Bloomberg 500 Dividend ETF,ETF,Cboe BZX
 DIA,State Street SPDR Dow Jones Industrial Average ETF Trust,ETF,NYSE Arca
 DIAL,Columbia Diversified Fixed Income Allocation ETF,ETF,NYSE Arca
 DICE,Tema Trading & Prediction Markets ETF,ETF,Cboe BZX
@@ -6672,6 +6672,7 @@ EQNR,Equinor ASA,Stock,NYSE
 EQS,"Equus Total Return, Inc. Common Stock",Stock,NYSE
 EQT,EQT Corporation Common Stock,Stock,NYSE
 EQTY,Kovitz Core Equity ETF,ETF,NYSE Arca
+EQW,Corgi Bloomberg 500 Equal Weight ETF,ETF,Cboe BZX
 EQWL,Invesco S&P 100 Equal Weight ETF,ETF,NYSE Arca
 EQX,Equinox Gold Corp. Common Shares,Stock,NYSE American
 ERC,Allspring Multi-Sector Income Fund Common Stock,Stock,NYSE American
@@ -6954,7 +6955,10 @@ FISR,State Street Fixed Income Sector Rotation ETF,ETF,NYSE Arca
 FITB,Fifth Third Bancorp Common Stock,Stock,NYSE
 FITE,State Street SPDR S&P Kensho Future Security ETF,ETF,NYSE Arca
 FITZ,Fitz-Gerald Must Have Portfolio ETF,ETF,NYSE Arca
+FIV,Corgi Bloomberg 500 ETF,ETF,Cboe BZX
 FIVA,Fidelity International Value Factor ETF,ETF,NYSE Arca
+FIVG,Corgi Bloomberg 500 Growth ETF,ETF,Cboe BZX
+FIVV,Corgi Bloomberg 500 Value ETF,ETF,Cboe BZX
 FIW,First Trust Water ETF,ETF,NYSE Arca
 FIX,"Comfort Systems USA, Inc. Common Stock",Stock,NYSE
 FIXP,FolioBeyond Enhanced Fixed Income Premium ETF,ETF,NYSE Arca
@@ -7718,7 +7722,6 @@ IAUX,i-80 Gold Corp. Common Shares,Stock,NYSE American
 IBCA,iShares iBonds Dec 2035 Term Corporate ETF,ETF,NYSE Arca
 IBCB,iShares iBonds Dec 2036 Term Corporate ETF,ETF,NYSE Arca
 IBD,Inspire Corporate Bond ETF,ETF,NYSE Arca
-IBDR,iShares iBonds Dec 2026 Term Corporate ETF,ETF,NYSE Arca
 IBDS,iShares iBonds Dec 2027 Term Corporate ETF,ETF,NYSE Arca
 IBDT,iShares iBonds Dec 2028 Term Corporate ETF,ETF,NYSE Arca
 IBDU,iShares iBonds Dec 2029 Term Corporate ETF,ETF,NYSE Arca
@@ -7728,7 +7731,6 @@ IBDX,iShares iBonds Dec 2032 Term Corporate ETF,ETF,NYSE Arca
 IBDY,iShares iBonds Dec 2033 Term Corporate ETF,ETF,NYSE Arca
 IBDZ,iShares iBonds Dec 2034 Term Corporate ETF,ETF,NYSE Arca
 IBFR,Innovator International Developed Managed 10 Buffer ETF,ETF,NYSE Arca
-IBHF,iShares iBonds 2026 Term High Yield and Income ETF,ETF,Cboe BZX
 IBHG,iShares iBonds 2027 Term High Yield and Income ETF,ETF,Cboe BZX
 IBHH,iShares iBonds 2028 Term High Yield and Income ETF,ETF,Cboe BZX
 IBHI,iShares iBonds 2029 Term High Yield and Income ETF,ETF,Cboe BZX
@@ -7973,6 +7975,7 @@ ISCF,iShares International Small-Cap Equity Factor ETF,ETF,NYSE Arca
 ISCG,iShares Morningstar Small-Cap Growth ETF,ETF,NYSE Arca
 ISCV,iShares Morningstar Small-Cap Value ETF,ETF,NYSE Arca
 ISD,"PGIM High Yield Bond Fund, Inc.",Stock,NYSE
+ISEM,IncomeQ Semiconductor Premium Income ETF,ETF,Cboe BZX
 ISEP,Innovator International Developed Power Buffer ETF  September,ETF,NYSE Arca
 ISMD,Inspire Small/Mid Cap ETF,ETF,NYSE Arca
 ISMF,iShares Managed Futures Active ETF,ETF,Cboe BZX
@@ -8090,7 +8093,7 @@ JBI,"Janus International Group, Inc. Common Stock",Stock,NYSE
 JBK,Lehman ABS 3.50 3.50% Adjustable Corp Backed Tr Certs GS Cap I,Stock,NYSE
 JBL,Jabil Inc. Common Stock,Stock,NYSE
 JBLG,Leverage Shares 2X Long JBL Daily ETF,ETF,Cboe BZX
-JBND,JPMorgan Active Bond ETF,ETF,NYSE
+JBND,JPMorgan Active Bond ETF,ETF,NYSE Arca
 JBS,JBS N.V. Class A Common Shares,Stock,NYSE
 JBTM,JBT Marel Corporation Common Stock,Stock,NYSE
 JCAL,JPMorgan California Tax Free Bond ETF,ETF,NYSE Arca
@@ -8258,6 +8261,7 @@ KDEC,Innovator U.S. Small Cap Power Buffer ETF - December,ETF,Cboe BZX
 KDEF,PLUS Korea Defense Industry Index ETF,ETF,NYSE Arca
 KDRN,Kingsbarn Tactical Bond ETF,ETF,NYSE Arca
 KDVD,Keeley Dividend ETF,ETF,NYSE Arca
+KEI,Kayne Energy Equity ETF,ETF,NYSE Arca
 KEMQ,KraneShares Public-Private Emerging Markets Internet and Technology ETF,ETF,NYSE Arca
 KEMX,KraneShares MSCI Emerging Markets ex China Index ETF,ETF,NYSE Arca
 KEN,Kenon Holdings Ltd. Ordinary Shares,Stock,NYSE
@@ -8274,6 +8278,7 @@ KFRC,"Kforce, Inc. Common Stock",Stock,NYSE
 KFY,Korn Ferry Common Stock,Stock,NYSE
 KGC,Kinross Gold Corporation Common Stock,Stock,NYSE
 KGLD,Kurv Gold Enhanced Income ETF,ETF,Cboe BZX
+KGRD,Kayne Power Equity ETF,ETF,NYSE Arca
 KGRN,KraneShares MSCI China Clean Technology Index ETF,ETF,NYSE Arca
 KGS,"Kodiak Gas Services, Inc. Common Stock",Stock,NYSE
 KHC,The Kraft Heinz Company Common Stock,Stock,NYSE
@@ -8466,6 +8471,7 @@ LNG,"Cheniere Energy, Inc. Common Stock",Stock,NYSE
 LNGX,Global X U.S. Natural Gas ETF,ETF,NYSE Arca
 LNN,Lindsay Corporation Common Stock,Stock,NYSE
 LNOK,Defiance Daily Target 2X Long NOK ETF,ETF,Cboe BZX
+LO,Corgi Bloomberg U.S. Low Volatility ETF,ETF,Cboe BZX
 LOAR,Loar Holdings Inc. Common Stock,Stock,NYSE
 LOB,"Live Oak Bancshares, Inc. Common Stock",Stock,NYSE
 LOCL,Local Bounti Corporation Common Stock,Stock,NYSE
@@ -8606,6 +8612,7 @@ MBSD,Northern Trust Disciplined Duration MBS ETF,ETF,NYSE Arca
 MBSF,Regan Floating Rate MBS ETF,ETF,NYSE Arca
 MBSX,Regan Fixed Rate MBS ETF,ETF,Other
 MC,Moelis & Company Class A Common Stock,Stock,NYSE
+MCA,Corgi Bloomberg U.S. Mid Cap ETF,ETF,Cboe BZX
 MCB,Metropolitan Bank Holding Corp. Common Stock,Stock,NYSE
 MCD,McDonald's Corporation Common Stock,Stock,NYSE
 MCH,Matthews China Active ETF,ETF,NYSE Arca
@@ -8777,6 +8784,7 @@ MOG-A,Moog Inc. Class A Common Stock,Stock,NYSE
 MOG-B,Moog Inc. Class B Common Stock,Stock,NYSE
 MOGU,MOGU Inc. American Depositary Shares (each  representing 25 Class A Ordinary Shares),Stock,NYSE
 MOH,Molina Healthcare Inc Common Stock,Stock,NYSE
+MOME,Corgi Bloomberg U.S. Momentum ETF,ETF,Cboe BZX
 MOO,VanEck Agribusiness ETF,ETF,NYSE Arca
 MORT,VanEck Mortgage REIT Income ETF,ETF,NYSE Arca
 MOS,Mosaic Company (The) Common Stock,Stock,NYSE
@@ -8879,6 +8887,7 @@ MUFG,"Mitsubishi UFJ Financial Group, Inc. Common Stock",Stock,NYSE
 MUG,Leverage Shares 2X Long MU Daily ETF,ETF,Cboe BZX
 MUIB,Direxion MU Defined Income Boost ETF,ETF,Cboe BZX
 MUJ,"Blackrock MuniHoldings New Jersey Quality Fund, Inc. Common Stock",Stock,NYSE
+MUL,Corgi Bloomberg U.S. Multifactor ETF,ETF,Cboe BZX
 MUNA,Northern Trust 2030 Tax-Exempt Distributing Ladder ETF,ETF,NYSE Arca
 MUNB,Northern Trust 2035 Tax-Exempt Distributing Ladder ETF,ETF,NYSE Arca
 MUNC,Northern Trust 2045 Tax-Exempt Distributing Ladder ETF,ETF,NYSE Arca
@@ -9275,6 +9284,7 @@ ONTO,Onto Innovation Inc. Common Stock,Stock,NYSE
 ONTX,Corgi ONTO 2x Daily ETF,ETF,Cboe BZX
 ONX,Tradr 2X Long ON Daily ETF,ETF,Cboe BZX
 OOMA,"Ooma, Inc. Common Stock",Stock,NYSE
+OOOO,Corgi Bloomberg 3000 ETF,ETF,Cboe BZX
 OOSP,Obra Opportunistic Structured Products ETF,ETF,NYSE Arca
 OPER,ETF ClearShares Ultra-Short Maturity ETF,ETF,NYSE Arca
 OPEX,Tradr 2X Long OPEN Daily ETF,ETF,Cboe BZX
@@ -9764,6 +9774,7 @@ QTJL,Innovator Growth Accelerated Plus ETF - July,ETF,Cboe BZX
 QTOC,Innovator Growth Accelerated Plus ETF - October,ETF,Cboe BZX
 QTUP,Defiance Long Pure Quantum ETF,ETF,Cboe BZX
 QTWO,"Q2 Holdings, Inc. Common Stock",Stock,NYSE
+QU,Corgi Bloomberg U.S. Quality ETF,ETF,Cboe BZX
 QUA,Corgi QBTS 2x Daily ETF,ETF,Cboe BZX
 QUAD,"Quad Graphics, Inc Class A Common Stock",Stock,NYSE
 QUAL,iShares MSCI USA Quality Factor ETF,ETF,Cboe BZX
@@ -10191,6 +10202,7 @@ SGDJ,Sprott Junior Gold Miners ETF,ETF,NYSE Arca
 SGDM,Sprott Gold Miners ETF,ETF,NYSE Arca
 SGHC,Super Group (SGHC) Limited Ordinary Shares,Stock,NYSE
 SGI,Somnigroup International Inc. Common Stock,Stock,NYSE
+SGIV,Significance Capital Enhanced Alpha ETF,ETF,Cboe BZX
 SGLC,SGI U.S. Large Cap Core ETF,ETF,NYSE Arca
 SGOL,abrdn Physical Gold Shares ETF,ETF,NYSE Arca
 SGOV,iShares 0-3 Month Treasury Bond ETF,ETF,NYSE
@@ -10811,6 +10823,7 @@ TOLL,Tema Monopolies and Oligopolies ETF,ETF,Cboe BZX
 TOLZ,ProShares DJ Brookfield Global Infrastructure ETF,ETF,NYSE Arca
 TONT,Graf Global Corp. Class A ordinary shares,Stock,NYSE American
 TOON,"Kartoon Studios, Inc. Common Stock",Stock,NYSE American
+TOOO,Corgi Bloomberg 2000 ETF,ETF,Cboe BZX
 TOPC,iShares S&P 500 3% Capped ETF,ETF,NYSE Arca
 TOPP,Toppoint Holdings Inc. Common Stock,Stock,NYSE American
 TOPS,"TOP Ships, Inc. Common Stock",Stock,NYSE American
@@ -11418,6 +11431,7 @@ WTV,WisdomTree U.S. Value Fund,ETF,NYSE Arca
 WU,Western Union Company (The) Common Stock,Stock,NYSE
 WUGI,AXS Esoterica NextG Economy ETF,ETF,Cboe BZX
 WULX,Tradr 2X Long WULF Daily ETF,ETF,Cboe BZX
+WUN,Corgi Bloomberg U.S. 100 ETF,ETF,Cboe BZX
 WWJD,Inspire International ETF,ETF,NYSE Arca
 WWR,"Westwater Resources, Inc. Common Stock",Stock,NYSE American
 WWW,"Wolverine World Wide, Inc. Common Stock",Stock,NYSE
