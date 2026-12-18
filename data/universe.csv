@@ -2275,7 +2275,7 @@ JCTC,Jewett-Cameron Trading Company - Common Shares,Stock,NASDAQ
 JD,"JD.com, Inc. - American Depositary Shares",Stock,NASDAQ
 JDOC,JPMorgan Healthcare Leaders ETF,ETF,NASDAQ
 JDZG,JIADE LIMITED - Class A Ordinary Shares,Stock,NASDAQ
-JEM,707 Cayman Holdings Limited - Ordinary Shares,Stock,NASDAQ
+JEM,707 Cayman Holdings Limited - Class A Ordinary Shares,Stock,NASDAQ
 JEMA,JPMorgan ActiveBuilders Emerging Markets Equity ETF,ETF,NASDAQ
 JEPQ,JPMorgan Nasdaq Equity Premium Income ETF,ETF,NASDAQ
 JF,J and Friends Holdings Limited - American Depositary Shares,Stock,NASDAQ
@@ -2309,6 +2309,7 @@ JTAI,Jet.AI Inc. - Common Stock,Stock,NASDAQ
 JTEK,JPMorgan U.S. Tech Leaders ETF,ETF,NASDAQ
 JTTT,JATT III Acquisition Corp - Ordinary Shares,Stock,NASDAQ
 JUNS,"Jupiter Neurosciences, Inc. - Common Stock",Stock,NASDAQ
+JUSE,JPMorgan U.S. Analyst ETF,ETF,NASDAQ
 JVA,"Coffee Holding Co., Inc. - Common Stock",Stock,NASDAQ
 JWEL,Jowell Global Ltd. - Ordinary Shares,Stock,NASDAQ
 JXG,JX Luxventure Group Inc. - Common Stock,Stock,NASDAQ
@@ -5044,7 +5045,7 @@ AQLT,iShares MSCI Global Quality Factor ETF,ETF,Cboe BZX
 AQN,Algonquin Power & Utilities Corp. Common Shares,Stock,NYSE
 AR,Antero Resources Corporation Common Stock,Stock,NYSE
 ARB,AltShares Merger Arbitrage ETF,ETF,NYSE Arca
-ARCM,Arrow Reserve Capital Management ETF,ETF,Cboe BZX
+ARCM,Arrow Reserve Capital Management ETF,ETF,Other
 ARCO,Arcos Dorados Holdings Inc. Class A Shares,Stock,NYSE
 ARCP,Aristotle Core Plus Income ETF,ETF,NYSE Arca
 ARCX,Tradr 2X Long ACHR Daily ETF,ETF,Cboe BZX
@@ -5316,8 +5317,6 @@ BCX,BlackRock Resources Common Shares of Beneficial Interest,Stock,NYSE
 BD,Russell Investments Core Plus Bond ETF,ETF,NYSE Arca
 BDBT,Bluemonte Core Bond ETF,ETF,NYSE Arca
 BDC,Belden Inc Common Stock,Stock,NYSE
-BDCX,"ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050",ETF,NYSE Arca
-BDCZ,"ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041",Stock,NYSE Arca
 BDEC,Innovator U.S. Equity Buffer ETF - December,ETF,Cboe BZX
 BDIV,AAM Brentview Dividend Growth ETF,ETF,NYSE Arca
 BDJ,Blackrock Enhanced Equity Dividend Trust,Stock,NYSE
@@ -5547,7 +5546,7 @@ BRN,"Barnwell Industries, Inc. Common Stock",Stock,NYSE American
 BRO,"Brown & Brown, Inc. Common Stock",Stock,NYSE
 BROL,Baron Risk Optimized Large Cap ETF,ETF,NYSE
 BROS,Dutch Bros Inc. Class A Common Stock,Stock,NYSE
-BRSL,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",Stock,NYSE
+BRSL,Brightstar Lottery PLC ,Stock,NYSE
 BRSM,MFS Blended Research Small-Mid Cap ETF,ETF,NYSE Arca
 BRSP,"BrightSpire Capital, Inc. Class A Common Stock",Stock,NYSE
 BRSV,EA Bridgeway Select Small-Cap Value ETF,ETF,Cboe BZX
@@ -5749,7 +5748,6 @@ CDX,Simplify High Yield ETF,ETF,NYSE Arca
 CE,Celanese Corporation Common Stock,Stock,NYSE
 CECO,CECO Environmental Corp. Common Stock,Stock,Other
 CEE,"The Central and Eastern Europe Fund, Inc. (The) Common Stock",Stock,NYSE
-CEFD,ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN,ETF,NYSE Arca
 CEFS,Saba Opportunistically Hedged Closed-End Funds ETF,ETF,Cboe BZX
 CEFZ,RiverNorth Active Income ETF,ETF,Cboe BZX
 CEGX,Tradr 2X Long CEG Daily ETF,ETF,Cboe BZX
@@ -7812,7 +7810,6 @@ IEV,iShares Europe ETF,ETF,NYSE Arca
 IEX,IDEX Corporation Common Stock,Stock,NYSE
 IEZ,iShares U.S. Oil Equipment & Services ETF,ETF,NYSE Arca
 IFEB,Innovator International Developed Power Buffer ETF  February,ETF,NYSE Arca
-IFED,ETRACS IFED Invest with the Fed TR Index ETN,ETF,NYSE Arca
 IFF,"International Flavors & Fragrances, Inc. Common Stock",Stock,NYSE
 IFLN,Invesco Bloomberg Enhanced Fallen Angels ETF,ETF,NYSE Arca
 IFLR,Innovator International Developed Managed Floor ETF,ETF,NYSE Arca
@@ -8393,7 +8390,7 @@ LCAP,Principal Capital Appreciation Select ETF,ETF,Cboe BZX
 LCF,Touchstone US Large Cap Focused ETF,ETF,Cboe BZX
 LCII,LCI Industries,Stock,NYSE
 LCIV,Logan Capital International ETF,ETF,NYSE
-LCLG,Logan Capital Large Cap Growth ETF,ETF,NYSE Arca
+LCLG,Logan Capital Large Cap Growth ETF,ETF,NYSE
 LCLN,"Lincoln International, Inc. Class A Common Stock",Stock,NYSE
 LCO,LOGIQ Contrarian Opportunities ETF,ETF,NYSE Arca
 LCOW,Pacer S&P 500 Quality FCF Aristocrats ETF,ETF,Cboe BZX
@@ -8737,7 +8734,6 @@ MLPA,Global X MLP ETF,ETF,NYSE Arca
 MLPB,"ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040",Stock,NYSE Arca
 MLPD,Global X MLP & Energy Infrastructure Covered Call ETF,ETF,NYSE Arca
 MLPI,NEOS MLP & Energy Infrastructure High Income ETF,ETF,Cboe BZX
-MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,ETF,NYSE Arca
 MLPX,Global X MLP & Energy Infrastructure ETF,ETF,NYSE Arca
 MLR,"Miller Industries, Inc. Common Stock",Stock,NYSE
 MLRG,iShares MSCI USA ETF,ETF,NYSE Arca
@@ -8910,7 +8906,6 @@ MVFD,Monarch Volume Factor Dividend Tree Index ETF,ETF,Cboe BZX
 MVFG,Monarch Volume Factor Global Unconstrained Index ETF,ETF,Cboe BZX
 MVPA,Miller Value Partners Appreciation ETF,ETF,NYSE
 MVPL,Miller Value Partners Leverage ETF,ETF,NYSE Arca
-MVRL,ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN,ETF,NYSE Arca
 MVV,ProShares Ultra MidCap400,ETF,NYSE Arca
 MWA,MUELLER WATER PRODUCTS Common Stock,Stock,NYSE
 MWG,Multi Ways Holdings Limited Class A Ordinary Shares,Stock,NYSE American
@@ -9305,7 +9300,7 @@ ORCL,Oracle Corporation Common Stock,Stock,NYSE
 ORCZ,Tradr 2X Short ORCL Daily ETF,ETF,Cboe BZX
 ORI,Old Republic International Corporation Common Stock,Stock,NYSE
 ORN,"Orion Group Holdings, Inc. Common",Stock,NYSE
-ORO,Arrow Valtoro ETF,ETF,Cboe BZX
+ORO,Arrow Valtoro ETF,ETF,Other
 OSCR,"Oscar Health, Inc. Class A Common Stock",Stock,NYSE
 OSCV,Opus Small Cap Value ETF,ETF,Cboe BZX
 OSEA,Harbor International Compounders ETF,ETF,NYSE Arca
@@ -10015,7 +10010,6 @@ RVNU,Xtrackers Municipal Infrastructure Revenue Bond Active ETF,ETF,NYSE Arca
 RVP,"Retractable Technologies, Inc. Common Stock",Stock,NYSE American
 RVT,"Royce Small-Cap Trust, Inc. Common Stock",Stock,NYSE
 RVTY,"Revvity, Inc. Common Stock",Stock,NYSE
-RW,Rainwater Equity ETF,ETF,NYSE Arca
 RWEM,Rayliant Wilshire NxtGen Emerging Markets Equity ETF,ETF,NYSE Arca
 RWJ,Invesco S&P SmallCap 600 Revenue ETF,ETF,NYSE Arca
 RWK,Invesco S&P MidCap 400 Revenue ETF,ETF,NYSE Arca
@@ -10978,7 +10972,6 @@ UBT,ProShares Ultra 20 Year Treasury,ETF,NYSE Arca
 UCB,"United Community Banks, Inc. Common Stock",Stock,NYSE
 UCBG,State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF,ETF,NYSE Arca
 UCC,ProShares Ultra Consumer Discretionary,ETF,NYSE Arca
-UCIB,"ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038",Stock,NYSE Arca
 UCO,ProShares Ultra Bloomberg Crude Oil,ETF,NYSE Arca
 UCON,First Trust Smith Unconstrained Bond ETF,ETF,NYSE Arca
 UCOP,ProShares Ultra Copper K-1 Free ETF,ETF,NYSE Arca
