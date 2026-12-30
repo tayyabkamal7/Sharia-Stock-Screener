@@ -1791,6 +1791,7 @@ GLOW,VictoryShares WestEnd Global Equity ETF,ETF,NASDAQ
 GLPI,"Gaming and Leisure Properties, Inc. - Common Stock",Stock,NASDAQ
 GLRE,"Greenlight Reinsurance, Ltd. - Class A Ordinary Shares",Stock,NASDAQ
 GLSI,"Greenwich LifeSciences, Inc. - Common stock",Stock,NASDAQ
+GLTK,GlobalTech Corporation - Common Stock,Stock,NASDAQ
 GLUE,"Monte Rosa Therapeutics, Inc. - Common Stock",Stock,NASDAQ
 GLWG,Leverage Shares 2X Long GLW Daily ETF,ETF,NASDAQ
 GLXG,Galaxy Payroll Group Limited - Class A Ordinary Shares,Stock,NASDAQ
@@ -4905,7 +4906,6 @@ AJAN,Innovator Equity Defined Protection ETF - 2 Yr to January 2028,ETF,Cboe BZX
 AJG,Arthur J. Gallagher & Co. Common Stock,Stock,NYSE
 AJUL,Innovator Equity Defined Protection ETF - 2 Yr to July 2026,ETF,Cboe BZX
 AKA,a.k.a. Brands Holding Corp. Common Stock,Stock,NYSE
-AKAF,The Frontier Economic Fund,ETF,NYSE
 AKAL,T-REX 2X Long AKAM Daily Target ETF,ETF,Cboe BZX
 AKO-A,Embotelladora Andina S.A. Common Stock,Stock,NYSE
 AKO-B,Embotelladora Andina S.A. Common Stock,Stock,NYSE
@@ -8456,7 +8456,6 @@ LNOK,Defiance Daily Target 2X Long NOK ETF,ETF,Cboe BZX
 LO,Corgi Bloomberg U.S. Low Volatility ETF,ETF,Cboe BZX
 LOAR,Loar Holdings Inc. Common Stock,Stock,NYSE
 LOB,"Live Oak Bancshares, Inc. Common Stock",Stock,NYSE
-LOCL,Local Bounti Corporation Common Stock,Stock,NYSE
 LOCT,Innovator Premium Income 15 Buffer ETF - October,ETF,Cboe BZX
 LODE,Comstock Inc. Common Stock,Stock,NYSE American
 LODI,AAM SLC Low Duration Income ETF,ETF,NYSE Arca
@@ -9088,6 +9087,7 @@ NSP,"Insperity, Inc. Common Stock",Stock,NYSE
 NSRX,Nasus Pharma Ltd. Ordinary Shares,Stock,NYSE American
 NSTR,"NorthStar Earth & Space Enterprises, Inc. Common Shares",Stock,NYSE American
 NTB,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,Stock,NYSE
+NTEN,ALPS N10 Growth Momentum & Profitability ETF,ETF,NYSE Arca
 NTH,"Nth Cycle Holdings, Inc. Common Stock",Stock,NYSE
 NTIP,"Network-1 Technologies, Inc. Common Stock",Stock,NYSE American
 NTR,Nutrien Ltd. Common Shares,Stock,NYSE
@@ -10612,6 +10612,7 @@ TAXM,BondBloxx IR+M Tax-Aware ETF for Massachusetts Residents,ETF,NYSE Arca
 TAXX,BondBloxx IR+M Tax-Aware Short Duration ETF,ETF,NYSE Arca
 TBBB,BBB Foods Inc. Class A Common Shares,Stock,NYSE
 TBF,ProShares Short 20+ Year Treasury,ETF,NYSE Arca
+TBFB,The Brinsmere Fund - Balanced ETF,ETF,NYSE Arca
 TBFC,The Brinsmere Fund  Conservative ETF,ETF,NYSE Arca
 TBFG,The Brinsmere Fund Growth ETF,ETF,NYSE Arca
 TBG,TBG Dividend Focus ETF,ETF,NYSE Arca
